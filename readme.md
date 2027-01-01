@@ -13,7 +13,7 @@ Emmulator View:
 
 The app loops through the 12 illustrated running frames from the tutorial's animation folder. Each frame is displayed for 210 ms. The animation starts when the activity gains focus and stops when it loses focus. The layout maintains a 4:5 image area in portrait and landscape.
 
-- [Portrait](./Screenshot/Tutorial3/Portrait.png)
-- [Landscape](./Screenshot/Tutorial3/Landscape.png)
+![Portrait](./Screenshot/Tutorial3/Portrait.png)
+![Landscape](./Screenshot/Tutorial3/Landscape.png)
 
 To build the debug APK, run `./gradlew :app:assembleDebug`.
