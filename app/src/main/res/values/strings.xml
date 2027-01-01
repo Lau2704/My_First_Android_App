@@ -1,6 +1,15 @@
 <resources>
-    <string name="app_name">Tutorial 4 Lau Kaixuan</string>
+    <string name="app_name">Tutorial 5 Lau Kaixuan</string>
+    <string name="runner_title">Tutorial 4 Lau Kaixuan</string>
     <string name="animation_description">Animated character running</string>
     <string name="run">Run</string>
     <string name="stop">Stop</string>
+    <string name="previous">Previous</string>
+    <string name="next">Next</string>
+    <string name="runner">Runner</string>
+    <string name="gallery_position">%1$d of %2$d · %3$s</string>
+    <string name="park_grand_canyon">Grand Canyon</string>
+    <string name="park_yellowstone">Yellowstone</string>
+    <string name="park_acadia">Acadia</string>
+    <string name="park_yosemite">Yosemite</string>
 </resources>

@@ -13,6 +13,9 @@
         android:theme="@style/Theme.My_First_Android_App">
         <activity
             android:name=".MainActivity"
+            android:exported="false" />
+        <activity
+            android:name=".GalleryActivity"
             android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
