@@ -29,12 +29,35 @@
         android:layout_width="0dp"
         android:layout_height="0dp"
         android:contentDescription="@string/animation_description"
-        android:scaleType="fitCenter"
         android:src="@drawable/blank"
-        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintBottom_toTopOf="@id/runButton"
         app:layout_constraintDimensionRatio="4:5"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@id/tutorialTitle" />
+
+    <Button
+        android:id="@+id/runButton"
+        android:layout_width="88dp"
+        android:layout_height="48dp"
+        android:layout_marginBottom="12dp"
+        android:backgroundTint="@color/tutorial_purple"
+        android:text="@string/run"
+        android:textColor="@android:color/white"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/stopButton"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintHorizontal_chainStyle="spread" />
+
+    <Button
+        android:id="@+id/stopButton"
+        android:layout_width="88dp"
+        android:layout_height="48dp"
+        android:backgroundTint="@color/tutorial_purple"
+        android:text="@string/stop"
+        android:textColor="@android:color/white"
+        app:layout_constraintBaseline_toBaselineOf="@id/runButton"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/runButton" />
 
 </androidx.constraintlayout.widget.ConstraintLayout>

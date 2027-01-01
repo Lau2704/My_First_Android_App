@@ -17,3 +17,10 @@ The app loops through the 12 illustrated running frames from the tutorial's anim
 ![Landscape](./Screenshot/Tutorial3/Landscape.png)
 
 To build the debug APK, run `./gradlew :app:assembleDebug`.
+
+## Tutorial 4: ConstraintLayout
+
+The app now includes Run and Stop buttons. They form a horizontal chain and share a baseline. The image retains its 4:5 ratio in portrait and landscape. The selected running state is retained when the screen rotates.
+
+![Portrait](./Screenshot/Tutorial4/Portrait.png)
+![Landscape](./Screenshot/Tutorial4/Landscape.png)
